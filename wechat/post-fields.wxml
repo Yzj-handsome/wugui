@@ -1,0 +1,18 @@
+<view class="zx-fields">
+  <view wx:if="{{!sensitive}}" class="zx-field">
+    <label for="zx-title">物品标题</label>
+    <input id="zx-title" name="title" value="{{form.title}}" maxlength="36"
+      class="zx-input {{focusKey === 'title' ? 'zx-focus' : ''}}"
+      data-key="title" bindfocus="onFieldFocus" bindblur="onFieldBlur"
+      bindinput="onFieldInput" placeholder="例如：绿色折叠雨伞"
+      placeholder-class="zx-placeholder" />
+  </view>
+  <view class="zx-field">
+    <label for="zx-note">{{sensitive ? '给服务点的说明（选填）' : '公开物品描述'}}</label>
+    <textarea id="zx-note" name="note" value="{{form.note}}" maxlength="400"
+      class="zx-area {{focusKey === 'note' ? 'zx-focus' : ''}}"
+      data-key="note" bindfocus="onFieldFocus" bindblur="onFieldBlur"
+      bindinput="onFieldInput" placeholder="{{sensitive ? '填写供服务点核对的线索' : '描述颜色、款式或大致地点'}}"
+      placeholder-class="zx-placeholder" />
+  </view>
+</view>

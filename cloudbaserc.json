@@ -1,0 +1,10 @@
+{
+  "envId": "qinghe-env-d0gzjtmlc3ed3d7bc",
+  "functions": [{
+    "name": "zhixun-service",
+    "runtime": "Nodejs20.19",
+    "timeout": 30,
+    "memorySize": 256,
+    "installDependency": false
+  }]
+}

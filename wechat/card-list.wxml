@@ -1,0 +1,21 @@
+<view class="zx-list">
+  <navigator wx:for="{{cards}}" wx:key="id" wx:for-item="card"
+    class="zx-card" url="{{card.detailUrl}}" hover-class="none">
+    <view class="zx-media">
+      <image wx:if="{{card.cover_url}}" src="{{card.cover_url}}"
+        mode="aspectFill" lazy-load binderror="onCoverError" data-id="{{card.id}}" data-src="{{card.cover_url}}" />
+      <text wx:else>暂无图片</text>
+    </view>
+    <view class="zx-body">
+      <view class="zx-tags">
+        <text class="zx-tag {{card.tone}}">{{card.statusText}}</text>
+        <text wx:if="{{card.matchText}}" class="zx-tag">{{card.matchText}}</text>
+      </view>
+      <text class="zx-title">{{card.title || '未识别物品'}}</text>
+      <text class="zx-meta">{{card.location || '地点待补充'}}</text>
+      <text class="zx-meta">{{card.occurred_text || '时间未填'}}</text>
+      <text wx:if="{{card.reason}}" class="zx-meta">相似点：{{card.reason}}</text>
+      <text wx:if="{{card.difference}}" class="zx-error">需要核对：{{card.difference}}</text>
+    </view>
+  </navigator>
+</view>

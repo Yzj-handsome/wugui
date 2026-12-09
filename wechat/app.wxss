@@ -1,0 +1,33 @@
+@import "./components.wxss";
+@import "./layout.wxss";
+@import "./motion.wxss";
+
+page {
+  --zx-primary: #1d4ed8;
+  --zx-pressed: #193fae;
+  --zx-on-primary: #ffffff;
+  --zx-primary-soft: #eaf2ff;
+  --zx-accent: #086750;
+  --zx-accent-soft: #e8f7f1;
+  --zx-bg: #f5f7fb;
+  --zx-surface: #ffffff;
+  --zx-ink: #0f172a;
+  --zx-secondary: #475569;
+  --zx-muted: #526277;
+  --zx-line: #d9e1ec;
+  --zx-field-edge: #788598;
+  --zx-error: #a52222;
+  --zx-ring: rgba(29, 78, 216, .18);
+  --zx-1: 8rpx;
+  --zx-2: 16rpx;
+  --zx-3: 24rpx;
+  --zx-4: 32rpx;
+  --zx-title: 34rpx;
+  --zx-body: 30rpx;
+  --zx-caption: 26rpx;
+  --zx-card-radius: 28rpx;
+  --zx-control-radius: 20rpx;
+  --zx-shadow: 0 4rpx 24rpx rgba(15, 23, 42, .07);
+  background: var(--zx-bg);
+  color: var(--zx-ink);
+}

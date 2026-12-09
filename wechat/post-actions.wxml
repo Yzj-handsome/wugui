@@ -1,0 +1,6 @@
+<view class="zx-actions">
+  <button class="zx-btn zx-primary {{busy ? '' : 'zx-enabled'}}" form-type="submit"
+    disabled="{{busy}}" hover-class="zx-pressed" hover-stay-time="80">预览发布</button>
+  <button class="zx-btn zx-secondary {{busy ? '' : 'zx-enabled'}}" bindtap="onFill"
+    disabled="{{busy}}" hover-class="zx-pressed" hover-stay-time="80">从文字补全空项</button>
+</view>

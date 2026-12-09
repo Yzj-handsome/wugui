@@ -1,0 +1,22 @@
+.zx-page {
+  box-sizing: border-box; width: 100%; max-width: 960px; margin: 0 auto;
+  padding: var(--zx-3); padding-bottom: calc(var(--zx-4) + env(safe-area-inset-bottom));
+}
+.zx-list, .zx-fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--zx-3); }
+.zx-actions { display: flex; flex-wrap: wrap; gap: var(--zx-2); margin-top: var(--zx-3); }
+.zx-actions .zx-btn { flex: 1 1 128px; }
+@media (max-width: 375px) {
+  .zx-page { --zx-title: 17px; --zx-body: 15px; --zx-caption: 13px; }
+}
+@media (min-width: 700px) {
+  .zx-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zx-page {
+    --zx-1: 4px; --zx-2: 8px; --zx-3: 12px; --zx-4: 16px;
+    --zx-title: 17px; --zx-body: 16px; --zx-caption: 14px;
+    --zx-card-radius: 14px; --zx-control-radius: 10px;
+  }
+  .zx-media { width: 80px; height: 80px; }
+  .zx-input { height: 44px; }
+  .zx-area { height: 120px; }
+  .zx-btn { padding: 10px 16px; }
+}
